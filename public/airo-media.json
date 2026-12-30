@@ -1,0 +1,122 @@
+{
+  "pages/home/network-news": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1407334229",
+    "requestedSize": {
+      "width": 800,
+      "height": 500,
+      "fit": "cover"
+    }
+  },
+  "pages/home/hero": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2264154683",
+    "requestedSize": {
+      "width": 1920,
+      "height": 1080,
+      "fit": "cover"
+    }
+  },
+  "pages/home/experience-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1328781175",
+    "requestedSize": {
+      "width": 1920,
+      "height": 800,
+      "fit": "cover"
+    }
+  },
+  "pages/home/leadership-portrait": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1462698290",
+    "requestedSize": {
+      "width": 600,
+      "height": 800,
+      "fit": "cover"
+    }
+  },
+  "pages/home/network-entertainment": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-network-entertainment-72b8ad6e.png",
+    "requestedSize": {
+      "width": 800,
+      "height": 500,
+      "fit": "cover"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/318df839a0c8944654675154a6c45bb7.png",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-network-entertainment-72b8ad6e.png",
+      "sourceBytes": 3695498,
+      "requestedSize": {
+        "width": 800,
+        "height": 500,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/home/services-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2107302607",
+    "requestedSize": {
+      "width": 1920,
+      "height": 800,
+      "fit": "cover"
+    }
+  },
+  "pages/home/network-sports": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2252473905",
+    "requestedSize": {
+      "width": 800,
+      "height": 500,
+      "fit": "cover"
+    }
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-horizontal-5b570769.png",
+    "naturalOrientation": "square"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-favicon-4fa831d6.png",
+    "darkSurfaceUrl": "/airo-assets/uploads/logo-favicon-4fa831d6.png"
+  },
+  "logo/primary": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-primary-718b237f.png",
+    "darkSurfaceUrl": "/airo-assets/uploads/logo-primary-718b237f.png",
+    "naturalOrientation": "square"
+  },
+  "logo/vertical": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-vertical-67c6f0e0.png",
+    "darkSurfaceUrl": "/airo-assets/uploads/logo-vertical-67c6f0e0.png",
+    "naturalOrientation": "vertical"
+  },
+  "pages/about/hero": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/pages-about-hero-3cc7db70.mp4",
+    "requestedSize": {
+      "width": 1920,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "imported/image-1792661945799": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/509564327"
+  },
+  "imported/image-1792666615625": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2289500333"
+  },
+  "leadership/sivaram-prasad": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/leadership-sivaram-prasad-b145e39c.webp"
+  },
+  "leadership/ganesh-kumar": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/leadership-ganesh-kumar-e1eefa78.webp"
+  }
+}

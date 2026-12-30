@@ -1,0 +1,86 @@
+{
+  "hero": {
+    "eyebrow": "Get in Touch",
+    "headline": "Let's Build Something Together",
+    "subheadline": "Whether you have a production brief, a broadcast requirement, or simply want to explore how Garuda Media Group can serve your organisation — we would love to hear from you."
+  },
+  "offices": [
+    {
+      "id": "off-1",
+      "region": "Andhra Pradesh",
+      "city": "Vijayawada",
+      "address": "Garuda Media Group, MG Road, Vijayawada, Andhra Pradesh — 520 010",
+      "phone": "+91 98765 43210",
+      "email": "ap@garudamediagroup.in"
+    },
+    {
+      "id": "off-2",
+      "region": "Telangana",
+      "city": "Hyderabad",
+      "address": "Garuda Media Group, Banjara Hills, Hyderabad, Telangana — 500 034",
+      "phone": "+91 98765 43211",
+      "email": "ts@garudamediagroup.in"
+    },
+    {
+      "id": "off-3",
+      "region": "Punjab",
+      "city": "Chandigarh",
+      "address": "Garuda Media Group, Sector 17, Chandigarh, Punjab — 160 017",
+      "phone": "+91 98765 43212",
+      "email": "pb@garudamediagroup.in"
+    }
+  ],
+  "general": {
+    "email": "info@garudamediagroup.in",
+    "phone": "+91 98765 43210",
+    "whatsapp": "919876543210"
+  },
+  "social": [
+    {
+      "id": "soc-1",
+      "platform": "YouTube",
+      "handle": "@GarudaMediaGroup",
+      "url": "https://youtube.com/@GarudaMediaGroup"
+    },
+    {
+      "id": "soc-2",
+      "platform": "Instagram",
+      "handle": "@garudamediagroup",
+      "url": "https://instagram.com/garudamediagroup"
+    },
+    {
+      "id": "soc-3",
+      "platform": "Facebook",
+      "handle": "Garuda Media Group",
+      "url": "https://facebook.com/garudamediagroup"
+    },
+    {
+      "id": "soc-4",
+      "platform": "X",
+      "handle": "@GarudaMedia",
+      "url": "https://x.com/GarudaMedia"
+    },
+    {
+      "id": "soc-5",
+      "platform": "LinkedIn",
+      "handle": "Garuda Media Group",
+      "url": "https://linkedin.com/company/garudamediagroup"
+    }
+  ],
+  "form": {
+    "headline": "Send Us an Enquiry",
+    "subheadline": "Fill in the form below and our team will get back to you within one business day.",
+    "services": [
+      "Video Production",
+      "Live Broadcasting",
+      "Channel Management",
+      "Digital Communications",
+      "Creative Services",
+      "OB Van & Equipment",
+      "Media Consultancy",
+      "Other"
+    ],
+    "successMessage": "Thank you for your enquiry. Our team will be in touch with you shortly.",
+    "whatsappLabel": "Or send us a message on WhatsApp"
+  }
+}

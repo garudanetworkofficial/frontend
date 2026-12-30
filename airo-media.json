@@ -1,0 +1,396 @@
+{
+  "pages/home/network-news": {
+    "requestedSize": {
+      "width": 800,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1407334229",
+    "searchQuery": "news broadcast television studio anchor desk",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1324199367",
+      "https://img1.wsimg.com/isteam/getty/1354866012"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-20T10:09:32.758Z",
+    "lastUpdated": "2026-10-20T10:09:32.758Z",
+    "gettyId": "1407334229",
+    "alternativeGettyIds": [
+      "1324199367",
+      "1354866012"
+    ]
+  },
+  "pages/home/hero": {
+    "requestedSize": {
+      "width": 1920,
+      "height": 1080,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2264154683",
+    "searchQuery": "broadcast studio control room monitors screens professional",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1089122772",
+      "https://img1.wsimg.com/isteam/getty/2180241040",
+      "https://img1.wsimg.com/isteam/getty/2180240967",
+      "https://img1.wsimg.com/isteam/getty/2291237658"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-20T10:09:33.979Z",
+    "lastUpdated": "2026-10-20T10:09:33.979Z",
+    "gettyId": "2264154683",
+    "alternativeGettyIds": [
+      "1089122772",
+      "2180241040",
+      "2180240967",
+      "2291237658"
+    ]
+  },
+  "pages/home/experience-bg": {
+    "requestedSize": {
+      "width": 1920,
+      "height": 800,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1328781175",
+    "searchQuery": "live event broadcasting professional media coverage outdoor",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1394183500",
+      "https://img1.wsimg.com/isteam/getty/2260024935"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-20T10:09:36.562Z",
+    "lastUpdated": "2026-10-20T10:09:36.562Z",
+    "gettyId": "1328781175",
+    "alternativeGettyIds": [
+      "1394183500",
+      "2260024935"
+    ]
+  },
+  "pages/home/leadership-portrait": {
+    "requestedSize": {
+      "width": 600,
+      "height": 800,
+      "fit": "cover"
+    },
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1462698290",
+    "searchQuery": "professional male executive CEO portrait formal business suit",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2260964949",
+      "https://img1.wsimg.com/isteam/getty/1878427023"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-20T10:09:38.918Z",
+    "lastUpdated": "2026-10-20T10:09:38.918Z",
+    "gettyId": "1462698290",
+    "alternativeGettyIds": [
+      "2260964949",
+      "1878427023"
+    ]
+  },
+  "pages/home/network-entertainment": {
+    "requestedSize": {
+      "width": 800,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-network-entertainment-72b8ad6e.png",
+    "searchQuery": "garuda entertainment movie studio logo premiere",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2289500333",
+      "https://img1.wsimg.com/isteam/getty/1300949137",
+      "https://img1.wsimg.com/isteam/getty/1205167710"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-20T10:09:40.486Z",
+    "lastUpdated": "2026-10-22T10:56:54.682Z",
+    "alternativeGettyIds": [
+      "2289500333",
+      "1300949137",
+      "1205167710"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-network-entertainment-72b8ad6e.png": "uww1ayy54j_1792666585927_file_QgVUChGfy4.png"
+    },
+    "uploadContentHash": "1b63afb9c4917d7599155934d31361d81fcc590411b668dd8f49f7ab96b9491d",
+    "resizedUrl": "/airo-assets/uploads/variants/318df839a0c8944654675154a6c45bb7.png",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-network-entertainment-72b8ad6e.png",
+      "sourceBytes": 3695498,
+      "requestedSize": {
+        "width": 800,
+        "height": 500,
+        "fit": "cover"
+      }
+    },
+    "caption": "garuda entertainment movie studio logo premiere"
+  },
+  "pages/home/services-bg": {
+    "requestedSize": {
+      "width": 1920,
+      "height": 800,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2107302607",
+    "searchQuery": "professional video production camera crew filming",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2218955992",
+      "https://img1.wsimg.com/isteam/getty/1135569876"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-20T10:09:45.238Z",
+    "lastUpdated": "2026-10-20T10:09:45.238Z",
+    "gettyId": "2107302607",
+    "alternativeGettyIds": [
+      "2218955992",
+      "1135569876"
+    ]
+  },
+  "pages/home/network-sports": {
+    "requestedSize": {
+      "width": 800,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2252473905",
+    "searchQuery": "sports broadcasting camera stadium live coverage",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1202313948",
+      "https://img1.wsimg.com/isteam/getty/834923602"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-20T10:09:45.628Z",
+    "lastUpdated": "2026-10-20T10:09:45.628Z",
+    "gettyId": "2252473905",
+    "alternativeGettyIds": [
+      "1202313948",
+      "834923602"
+    ]
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-horizontal-5b570769.png",
+    "searchQuery": "logo/horizontal",
+    "alternatives": [
+      "/airo-assets/uploads/logo-horizontal-718b237f.png",
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8743a879-aaf6-4a5a-80fc-f4d4bca44331/session/46974def-ab42-431c-8671-270e202743c1/horizontal-transparent-a4359750-600c-4216-badf-9821e5f7b04b/logo-logo.png"
+    ],
+    "productMockupsMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8743a879-aaf6-4a5a-80fc-f4d4bca44331/session/46974def-ab42-431c-8671-270e202743c1/horizontal-transparent-a4359750-600c-4216-badf-9821e5f7b04b/logo-logo.png": [
+        {
+          "type": "mug",
+          "label": "Mug",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8743a879-aaf6-4a5a-80fc-f4d4bca44331/session/46974def-ab42-431c-8671-270e202743c1/horizontal-mockup-mug-a4359750-600c-4216-badf-9821e5f7b04b/logo-logo.png"
+        },
+        {
+          "type": "card",
+          "label": "Business Card",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8743a879-aaf6-4a5a-80fc-f4d4bca44331/session/46974def-ab42-431c-8671-270e202743c1/horizontal-mockup-card-a4359750-600c-4216-badf-9821e5f7b04b/logo-logo.png"
+        },
+        {
+          "type": "tshirt",
+          "label": "T-Shirt",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8743a879-aaf6-4a5a-80fc-f4d4bca44331/session/46974def-ab42-431c-8671-270e202743c1/horizontal-mockup-tshirt-a4359750-600c-4216-badf-9821e5f7b04b/logo-logo.png"
+        },
+        {
+          "type": "box",
+          "label": "Packaging",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8743a879-aaf6-4a5a-80fc-f4d4bca44331/session/46974def-ab42-431c-8671-270e202743c1/horizontal-mockup-box-a4359750-600c-4216-badf-9821e5f7b04b/logo-logo.png"
+        }
+      ]
+    },
+    "productMockups": [
+      {
+        "type": "mug",
+        "label": "Mug",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8743a879-aaf6-4a5a-80fc-f4d4bca44331/session/46974def-ab42-431c-8671-270e202743c1/horizontal-mockup-mug-a4359750-600c-4216-badf-9821e5f7b04b/logo-logo.png"
+      },
+      {
+        "type": "card",
+        "label": "Business Card",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8743a879-aaf6-4a5a-80fc-f4d4bca44331/session/46974def-ab42-431c-8671-270e202743c1/horizontal-mockup-card-a4359750-600c-4216-badf-9821e5f7b04b/logo-logo.png"
+      },
+      {
+        "type": "tshirt",
+        "label": "T-Shirt",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8743a879-aaf6-4a5a-80fc-f4d4bca44331/session/46974def-ab42-431c-8671-270e202743c1/horizontal-mockup-tshirt-a4359750-600c-4216-badf-9821e5f7b04b/logo-logo.png"
+      },
+      {
+        "type": "box",
+        "label": "Packaging",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8743a879-aaf6-4a5a-80fc-f4d4bca44331/session/46974def-ab42-431c-8671-270e202743c1/horizontal-mockup-box-a4359750-600c-4216-badf-9821e5f7b04b/logo-logo.png"
+      }
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-20T10:09:58.291Z",
+    "lastUpdated": "2026-10-22T09:42:28.164Z",
+    "uploadSources": {
+      "/airo-assets/uploads/logo-horizontal-718b237f.png": "uww1ayy54j_1792491117402_file_ECaAPRziYp.png",
+      "/airo-assets/uploads/logo-horizontal-5b570769.png": "uww1ayy54j_1792662044872_file_JZWpmJExyH.png"
+    },
+    "uploadContentHash": "4d4fdfbb8dfd435401510d54acb497ed30b65f1178c52981ccc5bf07a106f83e",
+    "naturalOrientation": "square",
+    "caption": "logo/horizontal"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-favicon-4fa831d6.png",
+    "searchQuery": "",
+    "alternatives": [
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/8743a879-aaf6-4a5a-80fc-f4d4bca44331/session/baa94844-6194-4b00-888f-25b82cb14b70/favicon-transparent-671747c1-1a9e-4b75-928a-281a4f4ac258/logo-logo.png"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-20T10:10:13.757Z",
+    "lastUpdated": "2026-10-20T10:14:17.654Z",
+    "surfaceMode": "dark",
+    "darkSurfaceUrl": "/airo-assets/uploads/logo-favicon-4fa831d6.png",
+    "uploadSources": {
+      "/airo-assets/uploads/logo-favicon-4fa831d6.png": "uww1ayy54j_1792491117402_file_ECaAPRziYp.png"
+    },
+    "uploadContentHash": "6610d533a2b5fa219b790777d9c74c7021248171c0e8769473c146b79867ab3f"
+  },
+  "logo/primary": {
+    "darkSurfaceUrl": "/airo-assets/uploads/logo-primary-718b237f.png",
+    "surfaceMode": "dark",
+    "currentUrl": "/airo-assets/uploads/logo-primary-718b237f.png",
+    "userModified": true,
+    "mediaType": "logo",
+    "searchQuery": "",
+    "alternatives": [],
+    "uploadSources": {
+      "/airo-assets/uploads/logo-primary-718b237f.png": "uww1ayy54j_1792491117402_file_ECaAPRziYp.png"
+    },
+    "uploadContentHash": "6610d533a2b5fa219b790777d9c74c7021248171c0e8769473c146b79867ab3f",
+    "createdAt": "2026-10-20T10:14:17.654Z",
+    "lastUpdated": "2026-10-20T10:14:17.654Z",
+    "naturalOrientation": "square"
+  },
+  "logo/vertical": {
+    "darkSurfaceUrl": "/airo-assets/uploads/logo-vertical-67c6f0e0.png",
+    "surfaceMode": "dark",
+    "currentUrl": "/airo-assets/uploads/logo-vertical-67c6f0e0.png",
+    "userModified": true,
+    "mediaType": "logo",
+    "searchQuery": "",
+    "alternatives": [],
+    "uploadSources": {
+      "/airo-assets/uploads/logo-vertical-67c6f0e0.png": "uww1ayy54j_1792491117402_file_ECaAPRziYp.png"
+    },
+    "uploadContentHash": "6610d533a2b5fa219b790777d9c74c7021248171c0e8769473c146b79867ab3f",
+    "createdAt": "2026-10-20T10:14:17.654Z",
+    "lastUpdated": "2026-10-20T10:14:17.654Z",
+    "naturalOrientation": "vertical"
+  },
+  "pages/about/hero": {
+    "requestedSize": {
+      "width": 1920,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/pages-about-hero-3cc7db70.mp4",
+    "searchQuery": "white sports sneakers with red blue accents",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/509564327",
+      "https://img1.wsimg.com/isteam/getty/482544381",
+      "https://img1.wsimg.com/isteam/getty/509489811"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-20T10:20:27.793Z",
+    "lastUpdated": "2026-10-22T09:39:03.863Z",
+    "alternativeGettyIds": [
+      "509564327",
+      "482544381",
+      "509489811"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-about-hero-3cc7db70.mp4": "uww1ayy54j_1792661916772_file_0EwrEKVRAj.mp4"
+    },
+    "uploadContentHash": "3cc7db7030596d65afa9f8e0ab8293fb45b4be5390dbaaa42d27604e33381aa1",
+    "caption": "white sports sneakers with red blue accents"
+  },
+  "imported/image-1792661945799": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/509564327",
+    "searchQuery": "man in business shirt smiling portrait",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/509564327"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/about/hero",
+    "createdAt": "2026-10-22T09:39:05.800Z",
+    "lastUpdated": "2026-10-22T09:39:05.800Z",
+    "caption": "man in business shirt smiling portrait"
+  },
+  "imported/image-1792666615625": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2289500333",
+    "searchQuery": "film camera on tripod neon stage set",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2289500333"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/home/network-entertainment",
+    "createdAt": "2026-10-22T10:56:55.625Z",
+    "lastUpdated": "2026-10-22T10:56:55.625Z",
+    "caption": "film camera on tripod neon stage set"
+  },
+  "leadership/sivaram-prasad": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/leadership-sivaram-prasad-b145e39c.webp",
+    "searchQuery": "man working on laptop at office desk",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-12-29T06:57:43.978Z",
+    "lastUpdated": "2026-12-29T06:57:43.978Z",
+    "uploadSources": {
+      "/airo-assets/uploads/leadership-sivaram-prasad-b145e39c.webp": "uww1ayy54j_1798527367394_file_v3mMwj7lCY.webp"
+    },
+    "uploadContentHash": "95efaaf1b6dce62b386a5fbf05ca38d8d30ab404d73a0a43cf827bdaf5a7b018",
+    "caption": "man working on laptop at office desk"
+  },
+  "leadership/ganesh-kumar": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/leadership-ganesh-kumar-e1eefa78.webp",
+    "searchQuery": "man sitting in office chair indoors",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-12-29T06:57:48.254Z",
+    "lastUpdated": "2026-12-29T06:57:48.254Z",
+    "uploadSources": {
+      "/airo-assets/uploads/leadership-ganesh-kumar-e1eefa78.webp": "uww1ayy54j_1798527373780_file_7SmHZmaOJR.webp"
+    },
+    "uploadContentHash": "8455bdec1c1c6f28d2aa9e1ab9ed237a3142dfe777377d4a3882b787d5c344c7",
+    "caption": "man sitting in office chair indoors"
+  }
+}

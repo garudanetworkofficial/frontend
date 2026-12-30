@@ -1,0 +1,179 @@
+{
+  "hero": {
+    "eyebrow": "Our Portfolio",
+    "headline": "Work That Speaks for Itself",
+    "subheadline": "A showcase of video productions, live broadcasts, event coverage and creative projects delivered for governments, institutions and enterprises across Andhra Pradesh and Telangana."
+  },
+  "categories": [
+    {
+      "id": "cat-all",
+      "label": "All Work"
+    },
+    {
+      "id": "cat-gov",
+      "label": "Government"
+    },
+    {
+      "id": "cat-live",
+      "label": "Live Broadcast"
+    },
+    {
+      "id": "cat-corp",
+      "label": "Corporate"
+    },
+    {
+      "id": "cat-doc",
+      "label": "Documentary"
+    },
+    {
+      "id": "cat-event",
+      "label": "Event Coverage"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p-1",
+      "title": "State Government Campaign Film",
+      "category": "cat-gov",
+      "categoryLabel": "Government",
+      "type": "Video Production",
+      "description": "Full-scale broadcast campaign film produced for a state government department — covering pre-production, multi-location shoot, post-production and broadcast delivery.",
+      "tags": [
+        "Multi-Camera",
+        "Broadcast Delivery",
+        "Post-Production"
+      ]
+    },
+    {
+      "id": "p-2",
+      "title": "Live Legislative Assembly Coverage",
+      "category": "cat-live",
+      "categoryLabel": "Live Broadcast",
+      "type": "Live Broadcasting",
+      "description": "End-to-end live broadcast coverage of legislative assembly proceedings, including multi-feed switching, graphics and real-time transmission.",
+      "tags": [
+        "Live Transmission",
+        "Multi-Feed",
+        "Graphics"
+      ]
+    },
+    {
+      "id": "p-3",
+      "title": "Corporate Brand Film",
+      "category": "cat-corp",
+      "categoryLabel": "Corporate",
+      "type": "Corporate Film",
+      "description": "Premium brand film for a leading enterprise — scripted, shot and produced to broadcast standards for internal and external communications.",
+      "tags": [
+        "Brand Film",
+        "Scripted",
+        "Broadcast Grade"
+      ]
+    },
+    {
+      "id": "p-4",
+      "title": "Regional Documentary Series",
+      "category": "cat-doc",
+      "categoryLabel": "Documentary",
+      "type": "Documentary",
+      "description": "Multi-episode documentary series exploring the culture, heritage and development of the Telugu states — produced for broadcast on Garuda Explorer.",
+      "tags": [
+        "Series",
+        "Multi-Episode",
+        "Cultural"
+      ]
+    },
+    {
+      "id": "p-5",
+      "title": "Public Sector Infrastructure Launch",
+      "category": "cat-gov",
+      "categoryLabel": "Government",
+      "type": "Event Coverage",
+      "description": "Live broadcast and video production for a major public infrastructure launch event — including OB van deployment, multi-camera coverage and live streaming.",
+      "tags": [
+        "OB Van",
+        "Live Stream",
+        "Multi-Camera"
+      ]
+    },
+    {
+      "id": "p-6",
+      "title": "Sports Tournament Live Broadcast",
+      "category": "cat-live",
+      "categoryLabel": "Live Broadcast",
+      "type": "Sports Broadcasting",
+      "description": "Comprehensive live broadcast production for a regional sports tournament — stadium coverage, commentary integration and real-time broadcast delivery.",
+      "tags": [
+        "Sports",
+        "Stadium",
+        "Commentary"
+      ]
+    },
+    {
+      "id": "p-7",
+      "title": "Corporate Annual Conference",
+      "category": "cat-event",
+      "categoryLabel": "Event Coverage",
+      "type": "Event Coverage",
+      "description": "Full event production and broadcast coverage for a corporate annual conference — including stage production, multi-camera shoot and post-event highlight film.",
+      "tags": [
+        "Conference",
+        "Stage Production",
+        "Highlight Film"
+      ]
+    },
+    {
+      "id": "p-8",
+      "title": "Government Awareness Campaign",
+      "category": "cat-gov",
+      "categoryLabel": "Government",
+      "type": "Video Production",
+      "description": "Series of public awareness films produced for a government health initiative — scripted, shot and delivered across broadcast and digital platforms.",
+      "tags": [
+        "Awareness",
+        "Series",
+        "Digital & Broadcast"
+      ]
+    },
+    {
+      "id": "p-9",
+      "title": "Cultural Festival Broadcast",
+      "category": "cat-event",
+      "categoryLabel": "Event Coverage",
+      "type": "Live Broadcast",
+      "description": "Live broadcast and archival coverage of a major regional cultural festival — multi-stage coverage with simultaneous channel transmission.",
+      "tags": [
+        "Cultural",
+        "Multi-Stage",
+        "Live"
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "id": "st-1",
+      "value": "100+",
+      "label": "Projects Delivered"
+    },
+    {
+      "id": "st-2",
+      "value": "6",
+      "label": "Broadcast Channels"
+    },
+    {
+      "id": "st-3",
+      "value": "2",
+      "label": "States Served"
+    },
+    {
+      "id": "st-4",
+      "value": "7+",
+      "label": "Service Verticals"
+    }
+  ],
+  "cta": {
+    "headline": "Have a Project in Mind?",
+    "subheadline": "Tell us about your production, broadcast or communications requirement and we will put together the right team and solution for you.",
+    "buttonLabel": "Start a Conversation"
+  }
+}

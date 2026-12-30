@@ -1,0 +1,104 @@
+{
+  "hero": {
+    "eyebrow": "Our Founders & Leadership",
+    "headline": "Two Visionaries. One Powerful Vision.",
+    "subheadline": "Garuda Media Group is co-founded and led by two individuals who together bring strategic business leadership and deep technology expertise — united by a shared commitment to building the region's most trusted media organisation."
+  },
+  "founders": [
+    {
+      "id": "f-1",
+      "name": "Mr. Sivaram Prasad",
+      "title": "Co-Founder & Chief Executive Officer (CEO)",
+      "focus": "Business Leadership & Strategic Direction",
+      "photo": "/airo-assets/images/leadership/sivaram-prasad",
+      "photoAlt": "Mr. Sivaram Prasad, Co-Founder & CEO, Garuda Media Group",
+      "bio": [
+        {
+          "id": "f1-p1",
+          "text": "As Co-Founder and Chief Executive Officer, Mr. Sivaram Prasad is responsible for the overall strategic direction, business development and organisational leadership of Garuda Media Group."
+        },
+        {
+          "id": "f1-p2",
+          "text": "His leadership shapes the company's long-term vision and drives its mission to become the most trusted media partner for governments, public institutions and enterprises across Andhra Pradesh and Telangana."
+        },
+        {
+          "id": "f1-p3",
+          "text": "Under his direction, Garuda Media Group has grown into a comprehensive multimedia organisation operating across production, broadcasting, digital communications and creative services — with a network of six broadcast channels serving audiences across both Telugu states."
+        }
+      ],
+      "responsibilities": [
+        {
+          "id": "f1-r1",
+          "text": "Overall strategic direction and organisational leadership"
+        },
+        {
+          "id": "f1-r2",
+          "text": "Government and institutional partnerships"
+        },
+        {
+          "id": "f1-r3",
+          "text": "Business development and growth strategy"
+        },
+        {
+          "id": "f1-r4",
+          "text": "Brand positioning and stakeholder relations"
+        },
+        {
+          "id": "f1-r5",
+          "text": "Corporate governance and financial oversight"
+        }
+      ],
+      "statement": "Our mission is to build a media organisation that sets the standard for quality, integrity and innovation in Andhra Pradesh and Telangana — and beyond."
+    },
+    {
+      "id": "f-2",
+      "name": "Mr. P. Ganesh Kumar",
+      "title": "Co-Founder & Chief Technology Officer (CTO)",
+      "focus": "Technology & Broadcasting Infrastructure",
+      "photo": "/airo-assets/images/leadership/ganesh-kumar",
+      "photoAlt": "Mr. P. Ganesh Kumar, Co-Founder & CTO, Garuda Media Group",
+      "bio": [
+        {
+          "id": "f2-p1",
+          "text": "As Co-Founder and Chief Technology Officer, Mr. P. Ganesh Kumar leads the technology vision, broadcasting infrastructure and technical innovation at Garuda Media Group."
+        },
+        {
+          "id": "f2-p2",
+          "text": "He oversees the engineering, systems and technical operations that power the group's six-channel broadcast network and end-to-end production capabilities — ensuring every broadcast and production meets the highest standards of quality and reliability."
+        },
+        {
+          "id": "f2-p3",
+          "text": "His expertise in broadcasting technology and digital infrastructure is central to Garuda Media Group's ability to deliver broadcast-grade media solutions at scale — from live event coverage and multi-camera productions to digital distribution and channel management."
+        }
+      ],
+      "responsibilities": [
+        {
+          "id": "f2-r1",
+          "text": "Broadcasting infrastructure and systems architecture"
+        },
+        {
+          "id": "f2-r2",
+          "text": "Technology strategy and digital innovation"
+        },
+        {
+          "id": "f2-r3",
+          "text": "Multi-channel network operations and reliability"
+        },
+        {
+          "id": "f2-r4",
+          "text": "Production technology and technical standards"
+        },
+        {
+          "id": "f2-r5",
+          "text": "Digital platforms and distribution systems"
+        }
+      ],
+      "statement": "Technology is the backbone of every broadcast we deliver. Our infrastructure is built to meet the highest standards of reliability, quality and innovation."
+    }
+  ],
+  "cta": {
+    "headline": "Work with Our Leadership Team",
+    "subheadline": "For strategic partnerships, government engagements or enterprise media requirements, connect directly with the Garuda Media Group leadership.",
+    "buttonLabel": "Get in Touch"
+  }
+}

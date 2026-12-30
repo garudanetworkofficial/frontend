@@ -1,0 +1,122 @@
+{
+  "hero": {
+    "eyebrow": "About Us",
+    "headline": "Andhra Pradesh & Telangana's Premier Media Group",
+    "subheadline": "Built on a foundation of broadcast excellence, creative integrity and deep regional roots — Garuda Media Group is the trusted media partner for governments, institutions and enterprises across the two Telugu states."
+  },
+  "story": {
+    "sectionLabel": "Our Story",
+    "headline": "From Vision to Broadcast Reality",
+    "paragraphs": [
+      {
+        "id": "s-p1",
+        "text": "Garuda Media Group was founded with a singular purpose: to build a world-class multimedia production and broadcasting organisation rooted in the culture, language and aspirations of Andhra Pradesh and Telangana."
+      },
+      {
+        "id": "s-p2",
+        "text": "Starting with a commitment to professional-grade video production and live broadcasting, we have grown into a comprehensive media group operating across production, broadcasting, digital communications and creative services."
+      },
+      {
+        "id": "s-p3",
+        "text": "Today, Garuda Media Group operates a network of six broadcast channels, serves government departments, public institutions and corporate clients, and delivers media solutions that meet the highest standards of quality and reliability."
+      }
+    ]
+  },
+  "mission": {
+    "sectionLabel": "Mission & Vision",
+    "items": [
+      {
+        "id": "mv-1",
+        "label": "Our Mission",
+        "text": "To deliver broadcast-grade media production, communications and creative services that inform, inspire and connect the people of Andhra Pradesh and Telangana — and to be the most trusted media partner for governments, institutions and enterprises in the region."
+      },
+      {
+        "id": "mv-2",
+        "label": "Our Vision",
+        "text": "To be recognised as the leading multimedia production and broadcasting group in South India — known for our quality, integrity, regional depth and the breadth of our media network."
+      },
+      {
+        "id": "mv-3",
+        "label": "Our Commitment",
+        "text": "We are committed to upholding the highest standards of journalistic integrity, creative excellence and professional conduct in every project we undertake — for every client, every time."
+      }
+    ]
+  },
+  "values": {
+    "sectionLabel": "Our Values",
+    "headline": "What We Stand For",
+    "items": [
+      {
+        "id": "v-1",
+        "title": "Quality",
+        "description": "Broadcast-grade production standards on every project, regardless of scale."
+      },
+      {
+        "id": "v-2",
+        "title": "Integrity",
+        "description": "Honest, transparent and ethical conduct in all our media and communications work."
+      },
+      {
+        "id": "v-3",
+        "title": "Regional Pride",
+        "description": "Deep respect for the culture, language and heritage of Andhra Pradesh and Telangana."
+      },
+      {
+        "id": "v-4",
+        "title": "Innovation",
+        "description": "Continuously adopting new technologies and formats to stay ahead of the media landscape."
+      },
+      {
+        "id": "v-5",
+        "title": "Reliability",
+        "description": "Trusted by government and corporate clients to deliver on time, every time."
+      },
+      {
+        "id": "v-6",
+        "title": "Impact",
+        "description": "Creating media that genuinely informs, engages and makes a difference to audiences."
+      }
+    ]
+  },
+  "presence": {
+    "sectionLabel": "Our Presence",
+    "headline": "Serving Andhra Pradesh & Telangana",
+    "body": [
+      {
+        "id": "pr-p1",
+        "text": "Garuda Media Group operates across both Telugu states — Andhra Pradesh and Telangana — with production capabilities, broadcast infrastructure and on-ground teams positioned to serve clients across the region."
+      },
+      {
+        "id": "pr-p2",
+        "text": "Our media network of six channels reaches audiences across the states, while our production and communications services extend to government departments, public sector undertakings, educational institutions and corporate enterprises."
+      }
+    ],
+    "stats": [
+      {
+        "id": "st-1",
+        "value": "6",
+        "label": "Broadcast Channels"
+      },
+      {
+        "id": "st-2",
+        "value": "2",
+        "label": "States Served"
+      },
+      {
+        "id": "st-3",
+        "value": "7+",
+        "label": "Service Verticals"
+      },
+      {
+        "id": "st-4",
+        "value": "100+",
+        "label": "Projects Delivered"
+      }
+    ]
+  },
+  "cta": {
+    "headline": "Ready to Work with Us?",
+    "subheadline": "Get in touch to discuss your media production, broadcasting or communications requirements.",
+    "buttonLabel": "Contact Us"
+  }
+}

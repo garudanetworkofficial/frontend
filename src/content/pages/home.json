@@ -1,0 +1,182 @@
+{
+  "hero": {
+    "headline": "Your Vision.",
+    "headlineAccent": "Our Media Expertise.",
+    "subheadline": "Garuda Media Group — Andhra Pradesh & Telangana's premier multimedia production, broadcasting and communications partner for governments, institutions and enterprises.",
+    "cta1": "Explore Our Services",
+    "cta2": "Our Media Network"
+  },
+  "services": {
+    "sectionLabel": "What We Do",
+    "headline": "End-to-End Media Solutions",
+    "subheadline": "From broadcast production to digital communications, we deliver the full spectrum of media services your organisation needs.",
+    "items": [
+      {
+        "id": "s-1",
+        "title": "Video Production",
+        "description": "Broadcast-grade video production for government campaigns, corporate communications, documentaries and promotional content."
+      },
+      {
+        "id": "s-2",
+        "title": "Live Broadcasting",
+        "description": "End-to-end live event coverage and broadcast solutions for government events, public ceremonies and corporate productions."
+      },
+      {
+        "id": "s-3",
+        "title": "Channel Management",
+        "description": "Full-service management and operations for television channels — from content planning to transmission and compliance."
+      },
+      {
+        "id": "s-4",
+        "title": "Digital Communications",
+        "description": "Strategic digital content, social media production and online communications for institutions and enterprises."
+      },
+      {
+        "id": "s-5",
+        "title": "Creative Services",
+        "description": "Brand films, motion graphics, animation and creative content that communicates with clarity and impact."
+      },
+      {
+        "id": "s-6",
+        "title": "OB Van & Equipment",
+        "description": "State-of-the-art outside broadcast vehicles and professional equipment for on-location productions."
+      },
+      {
+        "id": "s-7",
+        "title": "Media Consultancy",
+        "description": "Strategic media advisory and consultancy for organisations building or expanding their media presence."
+      }
+    ]
+  },
+  "network": {
+    "sectionLabel": "Our Media Network",
+    "headline": "Six Channels. One Group.",
+    "subheadline": "Garuda Media Group operates a network of six broadcast channels serving audiences across Andhra Pradesh and Telangana.",
+    "channels": [
+      {
+        "id": "n-1",
+        "name": "Garuda News",
+        "descriptor": "News & Current Affairs",
+        "accentColor": "#CC1F2D"
+      },
+      {
+        "id": "n-2",
+        "name": "Garuda Bhakthi",
+        "descriptor": "Devotional & Spiritual",
+        "accentColor": "#1A4B9C"
+      },
+      {
+        "id": "n-3",
+        "name": "Garuda Entertainment",
+        "descriptor": "Entertainment & Drama",
+        "accentColor": "#CC1F2D"
+      },
+      {
+        "id": "n-4",
+        "name": "Garuda Sports",
+        "descriptor": "Sports & Live Events",
+        "accentColor": "#1A4B9C"
+      },
+      {
+        "id": "n-5",
+        "name": "Garuda Explorer",
+        "descriptor": "Travel & Discovery",
+        "accentColor": "#CC1F2D"
+      },
+      {
+        "id": "n-6",
+        "name": "Garuda Public Eye",
+        "descriptor": "Public Interest & Civic",
+        "accentColor": "#1A4B9C"
+      }
+    ]
+  },
+  "experience": {
+    "sectionLabel": "Our Experience",
+    "headline": "Built for the Demands of Broadcast",
+    "body": [
+      {
+        "id": "e-p1",
+        "text": "Garuda Media Group has delivered broadcast-grade media solutions for government departments, public institutions and corporate enterprises across Andhra Pradesh and Telangana."
+      },
+      {
+        "id": "e-p2",
+        "text": "Our capabilities span the full production pipeline — from pre-production planning and on-location shooting to post-production, broadcast and digital distribution."
+      }
+    ],
+    "capabilities": [
+      {
+        "id": "c-1",
+        "text": "Government Campaign Production"
+      },
+      {
+        "id": "c-2",
+        "text": "Live Event Broadcasting"
+      },
+      {
+        "id": "c-3",
+        "text": "Multi-Camera Productions"
+      },
+      {
+        "id": "c-4",
+        "text": "Documentary Filmmaking"
+      },
+      {
+        "id": "c-5",
+        "text": "Corporate Communications"
+      },
+      {
+        "id": "c-6",
+        "text": "Digital Content Strategy"
+      },
+      {
+        "id": "c-7",
+        "text": "Channel Operations"
+      },
+      {
+        "id": "c-8",
+        "text": "OB Van Services"
+      }
+    ]
+  },
+  "leadership": {
+    "sectionLabel": "Our Founders & Leadership",
+    "headline": "Two Visionaries. One Powerful Vision.",
+    "subheadline": "Garuda Media Group is led by two co-founders who bring together strategic business leadership and deep technology expertise to build the region's most trusted media organisation.",
+    "founders": [
+      {
+        "id": "f-1",
+        "name": "Mr. Sivaram Prasad",
+        "title": "Co-Founder & Chief Executive Officer (CEO)",
+        "focus": "Business Leadership & Strategic Direction",
+        "bio": "As CEO, Mr. Sivaram Prasad drives the overall strategic direction, business development and organisational growth of Garuda Media Group. His leadership shapes the company's vision for becoming the most trusted media partner for governments, institutions and enterprises across Andhra Pradesh and Telangana.",
+        "responsibilities": [
+          "Overall strategic direction and organisational leadership",
+          "Government and institutional partnerships",
+          "Business development and growth strategy",
+          "Brand positioning and stakeholder relations"
+        ],
+        "statement": "Our mission is to build a media organisation that sets the standard for quality, integrity and innovation in Andhra Pradesh and Telangana — and beyond."
+      },
+      {
+        "id": "f-2",
+        "name": "Mr. P. Ganesh Kumar",
+        "title": "Co-Founder & Chief Technology Officer (COO)",
+        "focus": "Technology & Broadcasting Infrastructure",
+        "bio": "As CTO, Mr. P. Ganesh Kumar leads the technology vision, broadcasting infrastructure and technical innovation at Garuda Media Group. He oversees the engineering and systems that power the group's six-channel broadcast network and end-to-end production capabilities.",
+        "responsibilities": [
+          "Broadcasting infrastructure and systems architecture",
+          "Technology strategy and digital innovation",
+          "Multi-channel network operations and reliability",
+          "Production technology and technical standards"
+        ],
+        "statement": "Technology is the backbone of every broadcast we deliver. Our infrastructure is built to meet the highest standards of reliability, quality and innovation."
+      }
+    ]
+  },
+  "cta": {
+    "headline": "Ready to Partner with Garuda Media Group?",
+    "subheadline": "Get in touch to discuss your media production, broadcasting or communications requirements.",
+    "buttonLabel": "Contact Us"
+  }
+}
