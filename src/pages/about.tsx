@@ -311,7 +311,7 @@ export default function AboutPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {[
                 { name: 'Mr. Sivaram Prasad', title: 'Co-Founder & Chief Executive Officer (CEO)', focus: 'Business Leadership & Strategic Direction' },
-                { name: 'Mr. P. Ganesh Kumar', title: 'Co-Founder & Chief Technology Officer (CTO)', focus: 'Technology & Broadcasting Infrastructure' }].
+                { name: 'Mr. P. Ganesh Kumar', title: 'Co-Founder & Chief Technology Officer (COO)', focus: 'Technology & Broadcasting Infrastructure' }].
                 map((f, i) =>
                 <motion.div
                   key={i}

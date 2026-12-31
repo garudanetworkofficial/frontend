@@ -62,7 +62,7 @@ export default function LeadershipPage() {
 
         <meta
           name="description"
-          content="Meet the co-founders of Garuda Media Group — Mr. Sivaram Prasad (CEO) and Mr. P. Ganesh Kumar (CTO). Two visionaries driving Andhra Pradesh & Telangana's premier media organisation."
+          content="Meet the co-founders of Garuda Media Group — Mr. Sivaram Prasad (CEO) and Mr. P. Ganesh Kumar (COO). Two visionaries driving Andhra Pradesh & Telangana's premier media organisation."
         />
 
         <link rel="canonical" href={url} />
@@ -74,7 +74,7 @@ export default function LeadershipPage() {
 
         <meta
           property="og:description"
-          content="Meet the co-founders of Garuda Media Group — Mr. Sivaram Prasad (CEO) and Mr. P. Ganesh Kumar (CTO)."
+          content="Meet the co-founders of Garuda Media Group — Mr. Sivaram Prasad (CEO) and Mr. P. Ganesh Kumar (COO)."
         />
 
         <meta property="og:url" content={url} />
