@@ -1,3 +1,4 @@
+
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
@@ -5,6 +6,18 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist/client",
   "rewrites": [
+    {
+      "source": "/airo-assets/images/logo/horizontal",
+      "destination": "/assets/media/logo-horizontal-5b570769.png"
+    },
+    {
+      "source": "/airo-assets/images/leadership/sivaram-prasad",
+      "destination": "/assets/media/shivaramsir.jpeg"
+    },
+    {
+      "source": "/airo-assets/images/leadership/ganesh-kumar",
+      "destination": "/assets/media/ganeshsir.jpeg"
+    },
     {
       "source": "/about",
       "destination": "/index.html"
